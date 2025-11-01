@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Colores principales -->
+    <color name="primary_blue">#1E88E5</color>
+    <color name="dark_blue">#1565C0</color>
+    <color name="light_blue">#E3F2FD</color>
+    <color name="accent_blue">#42A5F5</color>
+
+    <!-- Colores de fondo -->
+    <color name="background_gray">#F5F5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="bottom_nav_background">#1C1C1C</color>
+
+    <!-- Colores de texto -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_hint">#BDBDBD</color>
+
+    <!-- Colores de estado -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="error_red">#F44336</color>
+
+    <!-- Colores de UI -->
+    <color name="divider">#E0E0E0</color>
+    <color name="border_gray">#E0E0E0</color>
+    <color name="black">#FF000000</color>
+
+    <!-- Colores de rating -->
+    <color name="star_yellow">#FFC107</color>
+
+    <!-- Colores transparentes -->
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#80000000</color>
+
+
+</resources>
